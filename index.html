@@ -41,6 +41,8 @@ nav a:hover{color:var(--coral)}
 .cta{display:inline-block;margin-top:12px;background:var(--coral);color:#fff;padding:12px 22px;border-radius:40px;text-decoration:none;font-weight:600}
 .reel{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#0d1024;box-shadow:0 18px 50px rgba(0,0,0,.35)}
 .reel iframe,.reel img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;pointer-events:none}
+.reel img.fade{animation:unveil .8s ease 4s forwards}
+@keyframes unveil{to{opacity:0}}
 .reel a{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:clamp(14px,2vw,22px);color:#fff;text-decoration:none;background:linear-gradient(transparent 55%,rgba(0,0,0,.65))}
 .reel a b{font-family:Archivo,"Noto Sans HK";font-size:clamp(18px,2.4vw,28px);line-height:1.15;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .reel a small{font-size:13px;opacity:.9}
@@ -255,7 +257,7 @@ const bgEmb=w=>w[1]==="v"?"https://player.vimeo.com/video/"+vh(w)+(vh(w).include
 let reelKey="";
 const drawR=()=>{const w=REEL||W[0];if(!w)return;const k=w.join("|");if(k===reelKey)return;reelKey=k;const still=matchMedia("(prefers-reduced-motion: reduce), (hover: none), (max-width: 760px)").matches;
 $("reel").style.background=bg(w[3]||"Reel");
-$("reel").innerHTML=`<img src="${th(w)}" alt="">`+(still?"":`<iframe src="${bgEmb(w)}" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title=""></iframe>`)+`<a href="${url(w)}" data-r="${REEL?1:0}" aria-label="Play ${esc(REEL?"showreel":w[4])} with sound"><b>${esc(REEL?(w[4]||"Showreel"):w[3])}</b><small>${esc(REEL?(w[3]||""):w[0])}</small><i>Play with sound</i></a>`};
+$("reel").innerHTML=(still?"":`<iframe src="${bgEmb(w)}" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title=""></iframe>`)+`<img src="${th(w)}" alt=""${still?"":' class="fade"'}>`+`<a href="${url(w)}" data-r="${REEL?1:0}" aria-label="Play ${esc(REEL?"showreel":w[4])} with sound"><b>${esc(REEL?(w[4]||"Showreel"):w[3])}</b><small>${esc(REEL?(w[3]||""):w[0])}</small><i>Play with sound</i></a>`};
 let cur="All",q="";
 const drawF=()=>{$("filters").innerHTML=["All",...CATS].map(c=>`<button aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}<span>${c==="All"?W.length:W.filter(w=>w[0]===c).length}</span></button>`).join("")};
 const drawG=()=>{const s=q.toLowerCase();const L=W.filter(w=>(cur==="All"||w[0]===cur)&&(!s||(w[3]+" "+w[4]+" "+w[5]).toLowerCase().includes(s)));
