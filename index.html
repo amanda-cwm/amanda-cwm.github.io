@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manda's Work — Amanda, Media Producer</title>
+<meta name="description" content="Amanda — Hong Kong media producer. Commercials, music videos, corporate and TV, events and animation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&family=Noto+Sans+HK:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1024);--ink:light-dark(#0d1024,#f3f4fb);--mute:light-dark(#555a72,#a6abc8);--blue:#1f3cff;--coral:#ff5a3c;--card:light-dark(#eef0ff,#171b3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans HK",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Noto Sans HK",sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Archivo;font-size:20px}
+nav ul{display:flex;gap:clamp(12px,3vw,28px);list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--coral)}
+</style>
+<nav><div class="wrap"><b>Manda's Work</b><ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:clamp(28px,5vw,64px) 0 clamp(40px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,60px)}
+.hero p{font-size:18px;max-width:38ch;opacity:.92}
+.cta{display:inline-block;margin-top:12px;background:var(--coral);color:#fff;padding:12px 22px;border-radius:40px;text-decoration:none;font-weight:600}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wall a img+b,.wall a img~small{position:relative;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.wall a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.6))}
+.wall a b,.wall a small{z-index:1}
+.wall a{aspect-ratio:16/9;border-radius:6px;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 12px;text-decoration:none;color:#fff;position:relative;overflow:hidden;transition:transform .2s}
+.wall a:hover{transform:scale(1.03)}
+.wall a b{font-family:Archivo,"Noto Sans HK";font-size:clamp(13px,1.6vw,18px);line-height:1.1}
+.wall a small{font-size:12px;opacity:.85}
+.wall a:first-child{grid-column:span 2;grid-row:span 2}
+.wall a:first-child b{font-size:clamp(20px,3vw,32px)}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px}
+.stats div b{display:block;font-family:Archivo;font-size:36px;line-height:1}
+.stats div span{font-size:14px;opacity:.85}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="wrap">
+ <div>
+  <h1>Hi, I'm Amanda. Producer.</h1>
+  <p>Commercials, music videos, corporate and TV content, events and animation — produced from brief to final master.</p>
+  <a class="cta" href="#work">Watch the work</a>
+ </div>
+ <div class="wall" id="wall"></div>
+</div></header>
+
+<style>
+#work{padding:clamp(40px,6vw,80px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.head h2{font-size:clamp(32px,4vw,44px)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:2px solid var(--ink);background:none;color:var(--ink);border-radius:40px;padding:8px 16px;min-height:44px;font-weight:600;cursor:pointer}
+.filters button span{opacity:.6;font-weight:400;margin-left:4px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#q{flex:1 1 220px;max-width:320px;min-height:44px;font-size:16px;padding:8px 16px;border-radius:40px;border:2px solid var(--mute);background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px}
+.card{text-decoration:none;display:block}
+.thumb{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end;padding:12px 14px;color:#fff}
+.thumb img,.wall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover img{transform:scale(1.05)}
+.thumb s,.thumb i{z-index:1}
+.thumb b{font-family:Archivo,"Noto Sans HK";font-size:22px;line-height:1.05;max-width:80%}
+.thumb s{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.45);text-decoration:none;font-size:12px;padding:2px 10px;border-radius:20px}
+.thumb i{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .2s}
+.thumb i::after{content:"";border-left:12px solid var(--blue);border-block:7px solid transparent;margin-left:3px}
+.card:hover i{transform:scale(1.15)}
+.card h3{font:600 15px/1.35 Inter,"Noto Sans HK",sans-serif;margin:10px 0 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card p{margin:0;color:var(--mute);font-size:13px}
+.card p b{color:var(--ink);font-weight:600}
+dialog{border:0;padding:0;width:min(1100px,94vw);background:#000;border-radius:8px;overflow:visible}
+dialog::backdrop{background:rgba(5,7,20,.9)}
+.pl{aspect-ratio:16/9}.pl iframe{width:100%;height:100%;border:0;display:block}
+.cap{background:var(--bg);color:var(--ink);padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.cap a{color:var(--blue);font-weight:600}
+.x{position:absolute;right:-6px;top:-52px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#000;font-size:24px;cursor:pointer}
+.empty{color:var(--mute)}
+</style>
+<section id="work"><div class="wrap">
+ <div class="head"><h2>Work</h2><p class="empty" id="count"></p></div>
+ <div class="tools"><div class="filters" id="filters"></div><input id="q" type="search" placeholder="Search brand or title" aria-label="Search brand or title"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#about{background:var(--card);padding:clamp(40px,6vw,80px) 0}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+#about h2{font-size:clamp(32px,4vw,44px);margin-bottom:16px}
+#about p{max-width:60ch}
+.steps{display:grid;gap:10px}
+.step{background:var(--bg);border-radius:6px;padding:16px 20px;border-left:8px solid var(--blue)}
+.step:nth-child(even){border-color:var(--coral)}
+.lead{background:var(--blue);color:#fff;border-radius:6px;padding:22px 24px;margin-bottom:6px}
+.lead h3{font-size:24px;margin-bottom:6px}
+.lead p{margin:0;opacity:.92}
+.lead small{display:block;margin-top:12px;font-weight:600;font-size:13px;opacity:.85}
+.step h3{font-size:18px;margin-bottom:4px}
+.step p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:760px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap">
+ <div>
+  <h2>About</h2>
+  <p>I'm a Media Producer based in Hong Kong with 5+ years of hands-on experience across the full video production pipeline.</p>
+  <p>Since graduating from the School of Creative Media at the City University of Hong Kong in 2021, I have managed end-to-end media operations — from initial concept development and pre-production planning to on-set execution and post-production management.</p>
+  <p>I specialise in leading collaborative creative teams and working closely with clients, talent and post-production partners to deliver compelling, high-impact visual content on schedule and on budget.</p>
+ </div>
+ <div class="steps">
+  <div class="lead"><h3>End-to-end video production</h3><p>Full production workflows from creative brief to final master delivery for TVCs, branded media and digital campaigns.</p><small>Covering every stage below</small></div>
+  <div class="step"><h3>Pre-production &amp; logistics</h3><p>Budgeting, scheduling, location scouting, talent casting and crew coordination.</p></div>
+  <div class="step"><h3>On-set production management</h3><p>Supervising set operations, coordinating technical teams, keeping shoots on schedule and on brief.</p></div>
+  <div class="step"><h3>Post-production &amp; delivery</h3><p>Editing workflows, colour grading, motion graphics, master exports and multi-platform localisation.</p></div>
+  <div class="step"><h3>Audio &amp; voice-over</h3><p>VO talent booking, soundstage arrangements, recording sessions and final voice deliverables.</p></div>
+ </div>
+</div></section>
+
+<style>
+#contact{background:var(--blue);color:#fff;padding:clamp(48px,7vw,96px) 0 32px}
+#contact h2{font-size:clamp(36px,5vw,52px);max-width:16ch}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 48px}
+.links a{width:60px;height:60px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;transition:transform .2s,background .2s}
+.links a:hover{transform:translateY(-3px);background:var(--coral);color:#fff}
+footer{font-size:13px;opacity:.75}
+</style>
+<section id="contact"><div class="wrap">
+ <h2>Let's make the next one.</h2>
+ <div class="links">
+  <a href="mailto:amanda990415@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+  <a href="https://www.linkedin.com/in/amanda-cwm/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+  <a href="https://www.instagram.com/amanda_is_producing/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+ </div>
+ <footer>Manda's Work © 2026</footer>
+</div></section>
+
+<dialog id="dlg"><button class="x" id="close" aria-label="Close">×</button><div class="pl" id="pl"></div><div class="cap" id="cap"></div></dialog>
+
+<script>
+{
+/* ===== 作品資料來源 =====
+   SHEET：Google Sheet「發佈到網路」嘅 CSV 連結。網站開嗰陣會讀呢個 Sheet。
+   留空、或者讀唔到，就用下面嘅 W 名單（備用）。
+   Sheet 欄位次序：Category, Video link, Client, Title, Company, Role */
+const SHEET="https://docs.google.com/spreadsheets/d/e/2PACX-1vTqAZRmApcF99Xi0Q9tOzWnd3Hp2sk3PmAXh65VvjFyj1C3t5cDuxnGjF_2Eh6pM52ELo9bM3TQyeXB/pub?gid=0&single=true&output=csv";
+/* [category, platform y=YouTube v=Vimeo, video id, client, title, company, role] */
+const C="Commercial",M="Creative / MV",T="Corporate / TV",E="Event",A="Animation";
+const MS="Module Studio Limited",PP="Post-Production Producer",SB="Spicy Banana Creations Limited",CG="CG Producer",DJ="Dejavu Creative Limited",PR="Producer";
+let W=[
+[C,"y","xBfy9tASQMI","HKJC","2026/27 馬季開鑼 Season Opening — 全城出馬 The City Saddles Up",MS,PP],
+[C,"y","fLyQvdWb4r4","大快活","識飲梗係飲阿活錫蘭港式奶茶",MS,PP],
+[C,"y","HO181Bdbwbs","樂道 Chinesepharm","殿堂級第一 — Bob 同太太 Pearl 真心分享 樂道三七",MS,PP],
+[C,"y","XF6gx6Tv6OA","Watsons","亞運壁球第一金趙詠賢 首選 TRU NIAGEN® 樂加欣®",MS,PP],
+[C,"y","-vRnfJTuXiE","Watsons","TRU NIAGEN® 樂加欣® 幫你改善記性、轉數",MS,PP],
+[C,"y","AWxpsej54bA","Watsons","TRU NIAGEN® 樂加欣® 提升細胞能量 重啟狀態",MS,PP],
+[C,"y","Zubtt2G7tos","Hong Kong Tourism Board","Come enjoy a “Pandastic” Hong Kong 召集世界好友 暢遊香港",SB,CG],
+[C,"y","hTf1IFZCsZ4","SINOMAX","瞓極都唔夠？SINOMAX Hybrid 系列（完整版）",SB,CG],
+[C,"y","_wOJUX69_ls","Vita Green","維新烏絲 Vita Hair 納米激活生髮精華",SB,CG],
+[C,"y","9uIXJtrUJdA","AlipayHK","AlipayHK 點「紫」全新面貌登場",SB,CG],
+[C,"y","ns25mUcHAT0","AHC","AHC PRO Retinal 系列 告別細紋 重塑緊緻彈亮肌",SB,CG],
+[C,"y","3pDCNMqm998","好幸福","好幸福 補活素 複合基底系列 (2024)",SB,CG],
+[C,"y","A34oDLy0vqo","Fortune Pharm","特強幸福傷風咳素 藥效更齊，一擊全中！",SB,CG],
+[C,"y","paYLrqcuvDs","Adrien Gagnon 楓之寶","健腸益生菌150億 — 鍾嘉欣 全新廣告",SB,CG],
+[C,"y","MrOZRhuL3XA","Adrien Gagnon 楓之寶","特強葡萄糖胺750及軟骨素600 潤滑夠 關節先有救",SB,CG],
+[C,"y","9eukT_t3hGM","Standard Chartered","幫你回收卡數、分期、賬單 兼送你商務客位飛英國睇波",SB,CG],
+[C,"y","tbxuG5Apnwk","Standard Chartered","即時現金到手 兼送你商務客位飛英國睇波",SB,CG],
+[C,"y","RqHjuoluNpU","Standard Chartered","獲取額外資金 兼贏商務客位飛英國睇波",SB,CG],
+[C,"y","F-zgzTqMpVY","Standard Chartered","一次分期，一個機會 贏商務客位飛英國睇波",SB,CG],
+[C,"y","U5IjTv2Oozs","Manulife","第二集 宏利夠闊個人健康支援範圍",SB,CG],
+[C,"y","vayrG3u0q9g","Manulife","第一集 宏利帶領健康新闊度",SB,CG],
+[C,"y","0qMo3W81poU","Kobayashi 小林製藥","小林製藥生葉牙膏 和漢植萃 一刷收緊牙齦",SB,CG],
+[C,"y","CS1LUVpwD-E","Nestlé Dreyer's","雪糕品美學 Dessert, by Design — D-COLLECTION™ 開心果扭紋脆筒",SB,CG],
+[C,"y","TPdxqE7inSE","Hang Seng Bank","恒生 X Hazel — 尖沙咀 3D Billboard",SB,CG],
+[C,"y","e5NCAAY_Vu0","Hang Seng Bank","恒生 X Hazel — 轉用恒生 PayDay+，出糧賺多轉！",SB,CG],
+[C,"y","E2-jkyWzi1w","Blue Cross 藍十字","藍十字自選保 一單多保 劃一保障期",SB,CG],
+[C,"y","W32vZsYsS2g","Mannings 萬寧","萬家常滿足 福氣一條龍 新年活動",SB,CG],
+[C,"y","ZH6NW9iRJUY","MTR","港鐵 MTR Mobile 日常使費賺分篇 2 (2024) — 魏浚笙",SB,CG],
+[C,"y","mFQ277K5Ylc","MTR","港鐵 MTR Mobile 日常使費賺分篇 (2024) — 魏浚笙",SB,CG],
+[C,"y","sygrpX9vNhI","Discovery Bay","魏浚笙化身一日男友 漫遊愉景灣過暖笠笠聖誕",DJ,PR],
+[C,"y","23aEE-LjSyA","DiamondPro","DiamondPro 層疊式瑜珈墊 @crazywithyu",DJ,PR],
+[C,"y","kjYzKE31sTc","PureVita 純之益","PureVita 紓密益 女士專用益生菌+蔓越莓","",""],
+[C,"y","GISJCRV8F6U","Reich Pharm","莎華痔立消","",""],
+[M,"y","ERGlQKaC0lo","Heibi 月巴女子","HEIBI【分手愉快】Official Music Video","",""],
+[M,"y","dFZl4d55jt4","Allan CSL 陳肇麟","《這趟旅行若算開心》Fly Our Way — Official Music Video","",""],
+[M,"y","oppqx-Askjw","Maniac","《仍有心跳脈搏》feat. Marf 邱彥筒 — Official Music Video","",""],
+[M,"y","LHOYqoFeIDE","MIRROR","MIRROR《Sheesh》Official Music Video","",""],
+[M,"y","8qS_WqScQ7Q","Anson Lo 盧瀚霆","《浪漫殺死巨蟹座》Official Music Video","",""],
+[M,"y","STYXpX93HKM","Anson Lo 盧瀚霆","《Nah》Official Music Video","",""],
+[M,"y","YPJljJJzKFo","Gareth.T","勁浪漫 超溫馨 (official video)","",""],
+[M,"y","SW3Vj_8A0lQ","JUNI","上流 (Official Music Video)","",""],
+[M,"y","x-e8E04ZR0M","Felix 林智樂","《魔法情侶工作室》Official Music Video","",""],
+[M,"y","norfMAwARG4","Gigi 炎明熹","Little Magic — Official MV","",""],
+[M,"y","ecwNoU-d7s8","JW 王灝兒","分手後的自癒療程 — Official MV","",""],
+[M,"y","gfr7WSBrDKo","Fred Cheng 鄭俊弘","左搖右擺 — Official MV","",""],
+[M,"y","trqulifBCao","應智越 MrLittleCat","《幕後花絮》Unrequited Love — Official MV","",""],
+[M,"y","mrMdZvrMxnk","應智越 MrLittleCat","《Cut!》Official MV","",""],
+[T,"y","EArdZAfXusc","OCBC","OCBC 宏富理財 x 陳奐仁 — 一脈雙城，創富致遠","",""],
+[T,"y","5BQ4AbE9f3o","NOVO LAND","Superstar, NOVOBOT is returning to NOVO LAND","",""],
+[T,"y","UK2VPXCKfDQ","Shiseido","MIRROR 4子 x SHISEIDO 150th Celebration Party","",""],
+[T,"y","gaUatUUutTI","ViuTV","《小島奇譚》最後一集 — 《沙發衝浪》&《揭尾估》篇","",""],
+[T,"v","791442143","原創IP音樂會","精華片段 — 林奕匡 Phil Lam、黃妍 Cath Wong、李昭賢 Clara Lee","",""],
+[T,"y","y1GkKg25GLc","Toyota","Sienta x Mike 導大挑戰 第三集：Mike GO 瘋嘉年華！","",""],
+[T,"y","qSwh4Gch0i4","Toyota","Sienta x Mike 導大挑戰 第二集：貼地倉鼠搏命走！","",""],
+[T,"y","PzB8z5okDAs","Toyota","Sienta x Mike 導大挑戰 第一集：隨心所欲 Mode 難度","",""],
+[T,"y","DmwkNIRsO9I","HKUOC","醫言乳理 Epi 7 — 乳癌最新治療方法","",""],
+[T,"y","1_DFMMa47TM","HK Construction Association","HKCA Corporate Video Highlights 香港建造商會企業宣傳片","",""],
+[T,"y","Z9Muw63jBbQ","HKBU","BU人的話 — 袁嘉鎂：和生命競賽的鬥士","",""],
+[T,"y","jixqmkvRyEo","HKBU","BU人的話 — 錢穎儀博士：延續生命的奇蹟","",""],
+[T,"y","MFPJ7rFBdtQ","HKBU","BU人的話 — 梁美萍教授：創作源於生活","",""],
+[T,"y","FrGrcJyaykc","IL PICCO 意峰","寫意好選「宅」— 買樓投資秘訣","",""],
+[T,"y","DFcjYrGfxfs","IL PICCO 意峰","寫意好選「宅」— 揀樓攻略","",""],
+[T,"y","CBE7tnLMZuE","IL PICCO 意峰","寫意好選「宅」— 家居風水布局技巧","",""],
+[T,"y","-5wW1Va0Two","IL PICCO 意峰","寫意好選「宅」— 風水靚區、樓盤風水、家居布局全面睇","",""],
+[T,"y","c9MeQXAZxrc","Cigna","Cigna Care Manager 客戶真實個案（完整版）","",""],
+[T,"y","IyMrZ0j62Ek","Cigna","Cigna Care Manager 客戶真實個案（30s）","",""],
+[T,"y","bQYtH4ZymhU","Now 財經","營商・識見 第二十五集：香港樂生命集團","",""],
+[T,"y","3cbWDfs_swU","Now 財經","營商・識見 第二十四集：香港光電控股有限公司","",""],
+[T,"y","IKOMwILyskY","Now 財經","營商・識見 第二十一集：Infinite","",""],
+[T,"y","V5pa-ssWEkE","Now 財經","營商・識見 第二十集：日本山崎電器","",""],
+[E,"y","CoEsZgafxf0","IEEE PES","Welcome to the 2026 IEEE PES International Meeting","",""],
+[E,"y","zQOR7Svlxq4","HK Arts Development Council","第十六屆香港藝術發展獎頒獎禮 網上首播","",""],
+[E,"y","fEIMY8gr0qU","China Guardian HK","中國嘉德香港 2022 十週年慶典拍賣會","",""],
+[E,"y","NN5aWhdazuk","China Guardian HK","嘉品徵集 2021 秋季拍賣：中國書畫珍品","",""],
+[A,"y","c-va6cz_xiA","PER SE","SSR (Official Music Video)","",""],
+[A,"y","N92XPHSiIc8","HKDEA","輪 LOOP — 第十屆動畫支援計劃","",""]
+];
+const ORDER=[C,M,T,E,A];let CATS=ORDER.slice();
+const PAL=[["#1f3cff","#6f86ff"],["#ff5a3c","#ff9a5c"],["#0d1024","#3b4590"],["#3a1a6b","#ff5a3c"],["#0f7a5c","#1f3cff"],["#c2185b","#ff8a65"],["#1f3cff","#ff5a3c"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hash=s=>[...s].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7);
+const bg=s=>{const p=PAL[hash(s)%PAL.length];return `linear-gradient(135deg,${p[0]},${p[1]})`};
+const th=w=>w[1]==="v"?"https://vumbnail.com/"+w[2]+".jpg":"https://i.ytimg.com/vi/"+w[2]+"/hqdefault.jpg";
+const emb=w=>w[1]==="v"?"https://player.vimeo.com/video/"+w[2]+"?autoplay=1":"https://www.youtube-nocookie.com/embed/"+w[2]+"?autoplay=1&rel=0";
+const url=w=>w[1]==="v"?"https://vimeo.com/"+w[2]:"https://www.youtube.com/watch?v="+w[2];
+const $=id=>document.getElementById(id);
+const pickIds=[0,38,6,23,48,40,72].map(i=>W[i]&&W[i][2]).filter(Boolean);
+const drawW=()=>{const ix=[];pickIds.forEach(id=>{const i=W.findIndex(w=>w[2]===id);if(i>=0)ix.push(i)});for(let i=0;ix.length<7&&i<W.length;i++)if(!ix.includes(i))ix.push(i);
+$("wall").innerHTML=ix.map(i=>`<a href="${url(W[i])}" data-i="${i}" style="background:${bg(W[i][3])}"><img src="${th(W[i])}" alt="" loading="lazy"><b>${esc(W[i][3])}</b><small>${esc(W[i][0])}</small></a>`).join("")};
+let cur="All",q="";
+const drawF=()=>{$("filters").innerHTML=["All",...CATS].map(c=>`<button aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}<span>${c==="All"?W.length:W.filter(w=>w[0]===c).length}</span></button>`).join("")};
+const drawG=()=>{const s=q.toLowerCase();const L=W.filter(w=>(cur==="All"||w[0]===cur)&&(!s||(w[3]+" "+w[4]+" "+w[5]).toLowerCase().includes(s)));
+$("count").textContent=L.length+" films";
+$("grid").innerHTML=L.length?L.map(w=>`<a class="card" href="${url(w)}" data-i="${W.indexOf(w)}"><div class="thumb" style="background:${bg(w[3])}"><img src="${th(w)}" alt="${esc(w[3])}" loading="lazy"><s>${esc(w[0])}</s><i></i></div><h3>${esc(w[4])}</h3><p><b>${esc(w[3])}</b>${w[5]?" · "+esc(w[5])+" · "+esc(w[6]):""}</p></a>`).join(""):`<p class="empty">No films match.</p>`};
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;drawF();drawG()});
+$("q").addEventListener("input",e=>{q=e.target.value;drawG()});
+const dlg=$("dlg");
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-i]");if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();const w=W[a.dataset.i];$("pl").innerHTML=`<iframe src="${emb(w)}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="${esc(w[4])}"></iframe>`;$("cap").innerHTML=`<span><b>${esc(w[3])}</b> — ${esc(w[4])}</span><a href="${url(w)}" target="_blank" rel="noopener">Open on ${w[1]==="v"?"Vimeo":"YouTube"}</a>`;dlg.showModal()});
+$("close").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",()=>{$("pl").innerHTML=""});
+/* 讀 CSV（支援引號、逗號、換行） */
+const csv=t=>{const R=[];let r=[],f="",qt=false;for(let i=0;i<t.length;i++){const c=t[i];if(qt){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else qt=false}else f+=c}else if(c==='"')qt=true;else if(c===","){r.push(f);f=""}else if(c==="\n"||c==="\r"){if(c==="\r"&&t[i+1]==="\n")i++;r.push(f);R.push(r);r=[];f=""}else f+=c}if(f||r.length){r.push(f);R.push(r)}return R};
+/* 由連結搵 YouTube / Vimeo 影片 ID */
+const vid=u=>{u=String(u).trim();let m=u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/);if(m)return["y",m[1]];m=u.match(/vimeo\.com\/(?:.*\/)?(\d{6,})/);if(m)return["v",m[1]];return null};
+const fromSheet=t=>{const R=csv(t.replace(/^\uFEFF/,"")).filter(r=>r.some(x=>x.trim()));if(!R.length)return[];const h=R[0].map(x=>x.trim().toLowerCase());const col=n=>h.indexOf(n);const k=["category","video link","client","title","company","role"].map(col);if(k[0]<0||k[1]<0)return[];
+return R.slice(1).map(r=>{const g=i=>k[i]<0?"":(r[k[i]]||"").trim();const v=vid(g(1));return v&&g(0)?[g(0),v[0],v[1],g(2),g(3),g(4),g(5)]:null}).filter(Boolean)};
+const setCats=()=>{const s=[...new Set(W.map(w=>w[0]))];CATS=ORDER.filter(c=>s.includes(c)).concat(s.filter(c=>!ORDER.includes(c)));if(cur!=="All"&&!CATS.includes(cur))cur="All"};
+const drawAll=()=>{setCats();drawW();drawF();drawG()};
+drawAll();
+if(SHEET)fetch(SHEET,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=fromSheet(t);if(L.length){W=L;drawAll()}}).catch(()=>{});
+}
+</script>
+</body>
+</html>
